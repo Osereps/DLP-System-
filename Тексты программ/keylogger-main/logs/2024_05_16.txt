@@ -1,0 +1,65 @@
+		START OF LOG FILE
+
+Date: 2024/05/16
+IP Address: 192.168.47.1
+========================================================
+
+
+Focused Window: 
+
+est
+
+Focused Window: test (2).txt вЂ“ Р‘Р»РѕРєРЅРѕС‚
+
+
+
+Focused Window: РќРѕРІР°СЏ РІРєР»Р°РґРєР° - Google Chrome
+
+ [LALT] Рµ4СѓС‹Рµ РµСѓС‹Рµ [ENTER]
+
+
+Focused Window: test test - РџРѕРёСЃРє РІ Google - Google Chrome
+
+
+
+Focused Window: 
+
+еутест [ENTER]
+
+
+Focused Window: тест.docx - Word
+
+
+
+Focused Window: 
+
+еуые [ENTER]
+
+
+Focused Window: Переименование файла
+
+
+
+Focused Window: angl.docx - Word
+
+ [LALT] тест тест  [LALT] еу
+
+Focused Window: 
+
+
+
+Focused Window: Новая вкладка - Google Chrome
+
+весело тестирую  [LALT] еуые еуые еуые [ENTER]
+
+
+Focused Window: весело тестирую test test test - Поиск в Google - Google Chrome
+
+
+
+Focused Window: Теория.txt – Блокнот
+
+
+
+Focused Window: test (2).txt – Блокнот
+

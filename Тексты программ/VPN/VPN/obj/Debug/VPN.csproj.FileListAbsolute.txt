@@ -1,0 +1,11 @@
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.csproj.AssemblyReference.cache
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.csproj.GenerateResource.cache
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.csproj.CoreCompileInputs.cache
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.csproj.Up2Date
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\bin\Debug\VPN.exe.config
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\bin\Debug\VPN.exe
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\bin\Debug\VPN.pdb
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.Form1.resources
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.Properties.Resources.resources
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.exe
+C:\Users\Alex\Desktop\Диплом\VPN\VPN\obj\Debug\VPN.pdb
